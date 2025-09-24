@@ -1,6 +1,6 @@
 {
   "name": "@marteye/agri-toolkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TypeScript toolkit for agricultural data parsing and utilities",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
