@@ -1,0 +1,36 @@
+# Source files
+src/
+__tests__/
+
+# Configuration files
+.eslintrc.json
+.prettierrc
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+
+# Development files
+.gitignore
+.git/
+.github/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+coverage/
+*.test.ts
+*.spec.ts
+
+# Documentation source
+docs/
+
+# Temporary files
+tmp/
+temp/
+
+.claude
